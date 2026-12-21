@@ -1,0 +1,10 @@
+{
+  "client_id": "https://jacruzca.github.io/agenticos-client-id/client.json",
+  "client_name": "AgenticOS",
+  "redirect_uris": [
+    "https://davids-mac-mini.tail91b49d.ts.net:3400/api/me/mcp-connections/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
